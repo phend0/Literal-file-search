@@ -6,7 +6,7 @@
 
 The template is a clean Next.js 16 starter with TypeScript and Tailwind CSS 4. It's ready for AI-assisted expansion to build any type of application.
 
-Additionally, a Literal File Search Utility has been created using PyQt6 for Windows 11 desktop applications.
+Additionally, a Literal File Search Utility has been created using PyQt6 for Windows 11 desktop applications. The utility includes exact literal substring matching, directory browsing, recursive search options, threaded search for responsiveness, image thumbnail previews, multi-selection, and safe file deletion with confirmation.
 
 ## Recently Completed
 
